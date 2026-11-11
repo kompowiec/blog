@@ -2,37 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>https://kompowiec2.github.io/posts/</loc>
     <lastmod>2026-06-04T21:13:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/trizmaxxing/</loc>
+    <loc>https://kompowiec2.github.io/posts/trizmaxxing/</loc>
     <lastmod>2026-06-04T21:13:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/dashcam/</loc>
+    <loc>https://kompowiec2.github.io/posts/dashcam/</loc>
     <lastmod>2025-12-12T17:29:56+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/triz-matrix-proposal/</loc>
+    <loc>https://kompowiec2.github.io/posts/triz-matrix-proposal/</loc>
     <lastmod>2025-12-06T07:12:33+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/paczkomat/</loc>
+    <loc>https://kompowiec2.github.io/posts/paczkomat/</loc>
     <lastmod>2025-09-28T20:50:14+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/religion/</loc>
+    <loc>https://kompowiec2.github.io/posts/religion/</loc>
     <lastmod>2025-09-28T20:48:40+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/xep/</loc>
+    <loc>https://kompowiec2.github.io/posts/xep/</loc>
     <lastmod>2025-09-14T22:55:52+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/trolling/</loc>
+    <loc>https://kompowiec2.github.io/posts/trolling/</loc>
     <lastmod>2025-09-14T13:01:46+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://kompowiec2.github.io/</loc>
     <lastmod>2022-08-25T21:30:04+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/hedgewars/</loc>
+    <loc>https://kompowiec2.github.io/posts/hedgewars/</loc>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://kompowiec2.github.io/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://kompowiec2.github.io/tags/</loc>
   </url>
 </urlset>
