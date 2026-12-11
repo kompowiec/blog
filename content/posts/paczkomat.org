@@ -160,4 +160,20 @@ Assuming decimal units consistent with the rest of this article:
 Where the sneakernet makes sense:
 - *Break-even zone (~5–15 TB):* Once you cross a few terabytes—especially over a 150 Mbps upload—a 24–48h parcel delivery starts competing with or beating raw network transfer time.
 - *Practical sweet spot (~20 TB to ~2 PB):* At tens or hundreds of terabytes, a 600/150 Mbps line takes weeks or months just to push the data, whereas a parcel delivers it in 1–2 days.
-- **Best medium in the sweet spot:** *U.2/U.3 NVMe SSDs* (up to 2 PB in 125 drives at 7,000 MB/s, ~3.3 days sequential readout on one drive) beat M.2 NVMe on manageable drive count and readout time, while *LTO-10* remains the cold-storage value play when readout speed matters less than archival cost per TB.
+- *Best medium in the sweet spot:* *U.2/U.3 NVMe SSDs* (up to 2 PB in 125 drives at 7,000 MB/s, ~3.3 days sequential readout on one drive) beat M.2 NVMe on manageable drive count and readout time, while *LTO-10* remains the cold-storage value play when readout speed matters less than archival cost per TB.
+
+​Fiber (600/150 Mbps) vs. Parcel Locker Head-to-Head Using decimal
+
+units (150 Mbps upload = 18.75 MB/s; 600 Mbps download = 75 MB/s) and
+assuming sequential single-drive readout after a 24--48h parcel
+delivery:
+
+| Data Size | Fiber Upload (150 Mbps)   | Fiber Download (600 Mbps) | Parcel + U.2 NVMe Readout (7,000 MB/s) | Parcel + LTO-10 Readout (400 MB/s) |
+|-----------+---------------------------+---------------------------+----------------------------------------+------------------------------------|
+| *20 TB*   | 12d 8h 17m                | 3d 2h 4m                  | *1d 0h 48m -- 2d 0h 48m*               | *1d 13h 53m -- 2d 13h 53m*         |
+| *500 TB*  | 308d 15h 21m (~10.1 mo)   | 77d 3h 50m (~2.5 mo)      | *1d 19h 50m -- 2d 19h 50m*             | *15d 11h 13m -- 16d 11h 13m*       |
+| *2 PB*    | 1,234d 13h 27m (~3.38 yr) | 308d 15h 21m (~10.1 mo)   | *4d 7h 22m -- 5d 7h 22m*               | *58d 20h 53m -- 59d 20h 53m*       |
+
+Even if you include writing the data onto the drives beforehand
+(doubling the local I/O time), *U.2 NVMe* still moves *2 PB in under 9
+days*, compared to *over 3.3 years* over a 150 Mbps upload.
