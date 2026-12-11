@@ -93,6 +93,26 @@ We ask: What storage medium offers the best combination of capacity and read spe
 - data: 8 TB × 2500 = 20 PB of data
 - Transfer: from 925.9 Gb/s to 1.852 Tb/s
 - Read time for one drive: 38 minutes 5.714 seconds * 2500 = 66 days 3 hours 18 minutes 5 seconds
+
+** Honorable Mention (Cold Storage King): LTO-10 Tape Cartridges 📼
+If you don't care about random access and just want the cheapest, battle-tested enterprise archive medium per terabyte, magnetic tape is still alive and kicking. (Note: LTO drives are bulky, so here we only ship the cartridges—assuming the recipient already has a tape library waiting).
+
+- Typical size: 102 × 105.4 × 21.5 mm = 231,142 mm³ (~0.231 L)
+- Weight: ~220 g
+- Read speed (native): 400 MB/s (up to 1,000–1,200 MB/s compressed)
+- Capacity (native): 30 TB (standard LTO-10) or 40 TB (aramid-film LTO-10)
+- Max by Weight (25 kg limit):
+  - 25,000 g / 220 g ≈ 113 cartridges (24.86 kg)
+  - Data (30 TB / 40 TB native): *3.39 PB* (or *4.52 PB* with 40 TB cartridges; up to *11.3 PB* assuming 2.5:1 compression)
+- Max by Volume (Size C – 99.68 L):
+  - 99.68 L / 0.2311 L ≈ 431 cartridges (by strict 3D grid packing in 410 × 380 × 640 mm: 4 × 3 × 29 = 348 cartridges, which would weigh 76.56 kg—way over the 25 kg limit)
+- Effective Parcel Transfer Speed (over 24–48h delivery):
+  - At 3.39 PB: *156.9 – 313.9 Gb/s*
+  - At 4.52 PB: *209.3 – 418.5 Gb/s*
+- Sequential Readout Time (1 drive, native 400 MB/s):
+  - One 30 TB cartridge: 30,000,000 MB / 400 MB/s = *20 hours 50 minutes*
+  - All 113 cartridges (3.39 PB): *98 days 2 hours 10 minutes* (or *130 days 18 hours 40 minutes* for 4.52 PB)
+
 * Trivia
 ** Floppy 💾
 - Floppy Disk Specs (3.5")
