@@ -146,3 +146,18 @@ If you don't care about random access and just want the cheapest, battle-tested 
 - Min Height (191 mm) Limit
   - Each disc is 1.2 mm thick -> Max stacked discs in one vertical column: 191 mm / 1.2 mm = 159 discs per stack
   - or could arrange multiple stacks side-by-side: Each disc is 120 mm in diameter → stacks need ~125 mm spacing: Fit 3×3 stacks (125 × 3 = 375 mm in both directions)
+
+
+* Sneakernet Sweet Spot ⚡📦
+Instead of asking only what fits in a locker, a more practical question is: **at what data size does sending a parcel beat a internet connection and which medium hits the sweet spot?
+
+In my case it's 600 mbps download, 150 mbps upload.
+
+Assuming decimal units consistent with the rest of this article:
+- *Fiber upload (150 Mbps):* ~18.75 MB/s → *~1.62 TB / 24h* or *~3.24 TB / 48h* (before receiver download).
+- *Fiber download (600 Mbps):* ~75 MB/s → *~6.48 TB / 24h* or *~12.96 TB / 48h*.
+
+Where the sneakernet makes sense:
+- *Break-even zone (~5–15 TB):* Once you cross a few terabytes—especially over a 150 Mbps upload—a 24–48h parcel delivery starts competing with or beating raw network transfer time.
+- *Practical sweet spot (~20 TB to ~2 PB):* At tens or hundreds of terabytes, a 600/150 Mbps line takes weeks or months just to push the data, whereas a parcel delivers it in 1–2 days.
+- **Best medium in the sweet spot:** *U.2/U.3 NVMe SSDs* (up to 2 PB in 125 drives at 7,000 MB/s, ~3.3 days sequential readout on one drive) beat M.2 NVMe on manageable drive count and readout time, while *LTO-10* remains the cold-storage value play when readout speed matters less than archival cost per TB.
